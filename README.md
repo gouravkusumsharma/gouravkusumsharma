@@ -1,6 +1,8 @@
 # Gourav Kusum Sharma
 
-Welcome to my GitHub profile! I lead cross-functional genomic analysis teams, establish R&D bioinformatics departments, and architect autonomous SNV/CNV pipelines for clinical diagnostics and multi-omics research.
+Welcome to my GitHub profile! 
+
+I lead cross-functional genomic analysis teams, establish R&D bioinformatics departments, and architect autonomous SNV/CNV pipelines for clinical diagnostics and multi-omics research.
 
 ---
 
