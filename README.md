@@ -20,6 +20,6 @@ I lead cross-functional genomic analysis teams, establish R&D bioinformatics dep
 
 ---
 
-🌐 **Portfolio Website:** [gouravkusumsharma.github.io](https://gouravkusumsharma.github.io)  
+🌐 **Portfolio Website:** [https://www.gouravkusumsharma.workers.dev/](https://www.gouravkusumsharma.workers.dev/)  
 💼 **LinkedIn:** [linkedin.com/in/gouravkusumsharma](https://www.linkedin.com/in/gouravkusumsharma/)  
 📫 **Contact:** [gouravkusumsharma@gmail.com](mailto:gouravkusumsharma@gmail.com)
